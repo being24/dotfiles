@@ -13,8 +13,8 @@ cursor = "#feaf3c"
 text = "#061822"
 
 [colors.normal]
-black = "#1d485f"
-blue = "#255a62"
+black = "#4f6b7a"
+blue = "#4a9fd8"
 cyan = "#5fb1c2"
 green = "#008eab"
 magenta = "#77dbf4"
@@ -56,7 +56,8 @@ mods = "Shift"
 mouse = "Right"
 
 [window]
-opacity = 0.95
+opacity = 0.80
+
 [window.dimensions]
 columns = 120
 lines = 30
